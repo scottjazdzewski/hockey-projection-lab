@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T07:04:59.627811-05:00",
+  "generated_at": "2026-11-28T12:21:25.208201-05:00",
   "provider": {
     "name": "Daily Faceoff public pages",
     "access_mode": "PUBLIC_PAGE_NEXT_DATA",
@@ -17,7 +17,7 @@
         "goalie": {
           "name": "Jakub Dobes",
           "status": "CONFIRMED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": "2026-11-27T20:21:55.408Z",
           "source_name": "Renaud Lavoie",
           "source_url": "https://x.com/renlavoietva/status/2126410434370503066",
@@ -25,7 +25,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "updated_at": "2026-11-28T01:44:36.029Z",
           "source_name": "Arpon Basu",
           "source_url": "https://x.com/ArponBasu/status/2126397591378342205",
@@ -278,7 +278,7 @@
         "goalie": {
           "name": "Adin Hill",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -286,10 +286,10 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-28T00:07:29.353Z",
-          "source_name": "@SinBinVegas",
-          "source_url": "https://x.com/SinBinVegas/status/2126417992284242401",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:02:06.108Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020410",
           "groups": {
             "f1": [
               {
@@ -436,9 +436,9 @@
             ],
             "pp2": [
               {
-                "name": "Braeden Bowman",
+                "name": "Ivan Barbashev",
                 "position": "sk1",
-                "player_id": 30925
+                "player_id": 2737
               },
               {
                 "name": "William Karlsson",
@@ -446,9 +446,9 @@
                 "player_id": 2387
               },
               {
-                "name": "Ivan Barbashev",
+                "name": "Braeden Bowman",
                 "position": "sk3",
-                "player_id": 2737
+                "player_id": 30925
               },
               {
                 "name": "Rasmus Andersson",
@@ -478,9 +478,9 @@
                 "player_id": 3787
               },
               {
-                "name": "Rasmus Andersson",
+                "name": "Brayden McNabb",
                 "position": "sk4",
-                "player_id": 2762
+                "player_id": 1681
               }
             ],
             "pk2": [
@@ -495,14 +495,14 @@
                 "player_id": 2475
               },
               {
-                "name": "Brayden McNabb",
+                "name": "Parker Wotherspoon",
                 "position": "sk3",
-                "player_id": 1681
+                "player_id": 3836
               },
               {
-                "name": "Parker Wotherspoon",
+                "name": "Rasmus Andersson",
                 "position": "sk4",
-                "player_id": 3836
+                "player_id": 2762
               }
             ]
           },
@@ -530,7 +530,7 @@
         "goalie": {
           "name": "Andrei Vasilevskiy",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -538,10 +538,10 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T19:39:51.298Z",
-          "source_name": "Gabby Shirley",
-          "source_url": "https://x.com/Gabby_Shirley_/status/2126399341086585036",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:28:35.750Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020404",
           "groups": {
             "f1": [
               {
@@ -555,16 +555,16 @@
                 "player_id": 3842
               },
               {
-                "name": "Nikita Kucherov",
+                "name": "Jake Guentzel",
                 "position": "rw",
-                "player_id": 2031
+                "player_id": 2707
               }
             ],
             "f2": [
               {
-                "name": "Jake Guentzel",
+                "name": "Sam O'Reilly",
                 "position": "lw",
-                "player_id": 2707
+                "player_id": 36872
               },
               {
                 "name": "Brayden Point",
@@ -572,9 +572,9 @@
                 "player_id": 2456
               },
               {
-                "name": "Gage Goncalves",
+                "name": "Nikita Kucherov",
                 "position": "rw",
-                "player_id": 32521
+                "player_id": 2031
               }
             ],
             "f3": [
@@ -601,9 +601,9 @@
                 "player_id": 24312
               },
               {
-                "name": "Sam O'Reilly",
+                "name": "Gage Goncalves",
                 "position": "c",
-                "player_id": 36872
+                "player_id": 32521
               }
             ],
             "d1": [
@@ -703,9 +703,9 @@
                 "player_id": 26500
               },
               {
-                "name": "Victor Hedman",
+                "name": "Yanni Gourde",
                 "position": "sk5",
-                "player_id": 1369
+                "player_id": 2566
               }
             ],
             "pk1": [
@@ -755,6 +755,12 @@
           },
           "injuries": [
             {
+              "name": "Victor Hedman",
+              "injury_status": null,
+              "game_time_decision": true,
+              "player_id": 1369
+            },
+            {
               "name": "Conor Geekie",
               "injury_status": "ir",
               "game_time_decision": false,
@@ -778,20 +784,20 @@
       "home": {
         "abbr": "FLA",
         "goalie": {
-          "name": "Jacob Markstrom",
+          "name": "Akira Schmid",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "source_timestamp": null,
-          "source_name": null,
-          "source_url": null,
-          "player_id": 594
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "source_timestamp": "2026-11-28T15:29:22.207Z",
+          "source_name": "David Dwork",
+          "source_url": "https://thehockeynews.com/nhl/florida-panthers/game-day/streaking-panthers-set-to-host-rival-tampa-bay-in-search-of-elusive-fourth-straight-win",
+          "player_id": 29148
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T18:21:17.597Z",
-          "source_name": "Jameson Olive",
-          "source_url": "https://x.com/JamesonCoop/status/2126367217407205578",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:09:30.036Z",
+          "source_name": "Projected",
+          "source_url": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
           "groups": {
             "f1": [
               {
@@ -846,9 +852,9 @@
             ],
             "f4": [
               {
-                "name": "Garnet Hathaway",
+                "name": "Bokondji Imama",
                 "position": "lw",
-                "player_id": 2561
+                "player_id": 3925
               },
               {
                 "name": "Lars Eller",
@@ -900,13 +906,8 @@
             "g": [
               {
                 "name": "Jacob Markstrom",
-                "position": "g1",
-                "player_id": 594
-              },
-              {
-                "name": "Akira Schmid",
                 "position": "g2",
-                "player_id": 29148
+                "player_id": 594
               }
             ],
             "pp1": [
@@ -938,9 +939,9 @@
             ],
             "pp2": [
               {
-                "name": "Brad Marchand",
+                "name": "Eetu Luostarinen",
                 "position": "sk1",
-                "player_id": 124
+                "player_id": 28129
               },
               {
                 "name": "Sam Bennett",
@@ -1014,6 +1015,12 @@
               "injury_status": "ir",
               "game_time_decision": false,
               "player_id": 4612
+            },
+            {
+              "name": "Garnet Hathaway",
+              "injury_status": "dtd",
+              "game_time_decision": false,
+              "player_id": 2561
             }
           ]
         }
@@ -1024,20 +1031,20 @@
       "away": {
         "abbr": "NSH",
         "goalie": {
-          "name": "Juuse Saros",
+          "name": "Justus Annunen",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 2557
+          "player_id": 29146
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T17:42:25.986Z",
-          "source_name": "Alex Daugherty",
-          "source_url": "https://x.com/AlexDaugherty1/status/2126369436961562729",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:21:22.447Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020402",
           "groups": {
             "f1": [
               {
@@ -1145,14 +1152,14 @@
             ],
             "g": [
               {
-                "name": "Juuse Saros",
+                "name": "Justus Annunen",
                 "position": "g1",
-                "player_id": 2557
+                "player_id": 29146
               },
               {
-                "name": "Justus Annunen",
+                "name": "Juuse Saros",
                 "position": "g2",
-                "player_id": 29146
+                "player_id": 2557
               }
             ],
             "pp1": [
@@ -1269,7 +1276,7 @@
         "goalie": {
           "name": "Daniil Tarasov",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -1277,10 +1284,10 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-26T14:57:10.622Z",
-          "source_name": "Last Game (2026-11-25)",
-          "source_url": "https://www.nhl.com/gamecenter/2026020394",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:35:06.930Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020407",
           "groups": {
             "f1": [
               {
@@ -1525,20 +1532,20 @@
       "away": {
         "abbr": "WPG",
         "goalie": {
-          "name": "Stuart Skinner",
-          "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "source_timestamp": null,
-          "source_name": null,
-          "source_url": null,
-          "player_id": 4741
+          "name": "Nico Daws",
+          "status": "CONFIRMED",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "source_timestamp": "2026-11-28T15:32:21.554Z",
+          "source_name": "Winnipeg Free Press",
+          "source_url": "https://www.winnipegfreepress.com/breakingnews/2026/11/27/defence-lets-jets-top-line-shine",
+          "player_id": 29186
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T16:40:11.987Z",
-          "source_name": "Mitchell Clinton",
-          "source_url": "https://x.com/MitchellClinton/status/2126354680850595878",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:45:02.557Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020412",
           "groups": {
             "f1": [
               {
@@ -1646,14 +1653,14 @@
             ],
             "g": [
               {
-                "name": "Stuart Skinner",
+                "name": "Nico Daws",
                 "position": "g1",
-                "player_id": 4741
+                "player_id": 29186
               },
               {
-                "name": "Nico Daws",
+                "name": "Stuart Skinner",
                 "position": "g2",
-                "player_id": 29186
+                "player_id": 4741
               }
             ],
             "pp1": [
@@ -1782,7 +1789,7 @@
         "goalie": {
           "name": "Connor Hellebuyck",
           "status": "CONFIRMED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": "2026-11-27T15:57:48.305Z",
           "source_name": "Amanda Stein",
           "source_url": "https://x.com/amandacstein/status/2126343544453673004",
@@ -1790,10 +1797,10 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T17:45:34.284Z",
-          "source_name": "Mike Morreale",
-          "source_url": "https://x.com/mikemorrealeNHL/status/2126370530940928447",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:19:12.561Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020401",
           "groups": {
             "f1": [
               {
@@ -1901,14 +1908,14 @@
             ],
             "g": [
               {
-                "name": "Jake Allen",
+                "name": "Connor Hellebuyck",
                 "position": "g1",
-                "player_id": 1305
+                "player_id": 2465
               },
               {
-                "name": "Connor Hellebuyck",
+                "name": "Jake Allen",
                 "position": "g2",
-                "player_id": 2465
+                "player_id": 1305
               }
             ],
             "pp1": [
@@ -2050,20 +2057,20 @@
       "away": {
         "abbr": "CGY",
         "goalie": {
-          "name": "Devin Cooley",
+          "name": "Dustin Wolf",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 32944
+          "player_id": 29507
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T17:47:10.548Z",
-          "source_name": "Derek Wills",
-          "source_url": "https://x.com/dwillsnhl/status/2126370027905716251",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:18:25.180Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020401",
           "groups": {
             "f1": [
               {
@@ -2128,9 +2135,9 @@
                 "player_id": 2814
               },
               {
-                "name": "Brennan Othmann",
+                "name": "Martin Pospisil",
                 "position": "rw",
-                "player_id": 30831
+                "player_id": 28414
               }
             ],
             "d1": [
@@ -2171,14 +2178,14 @@
             ],
             "g": [
               {
-                "name": "Devin Cooley",
+                "name": "Dustin Wolf",
                 "position": "g1",
-                "player_id": 32944
+                "player_id": 29507
               },
               {
-                "name": "Dustin Wolf",
+                "name": "Devin Cooley",
                 "position": "g2",
-                "player_id": 29507
+                "player_id": 32944
               }
             ],
             "pp1": [
@@ -2292,12 +2299,6 @@
               "injury_status": "ir",
               "game_time_decision": false,
               "player_id": 1798
-            },
-            {
-              "name": "Martin Pospisil",
-              "injury_status": "out",
-              "game_time_decision": false,
-              "player_id": 28414
             }
           ]
         }
@@ -2305,20 +2306,20 @@
       "home": {
         "abbr": "NYR",
         "goalie": {
-          "name": "Dylan Garand",
+          "name": "Joonas Korpisalo",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 32794
+          "player_id": 2556
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T22:10:46.871Z",
-          "source_name": "Mollie Walker",
-          "source_url": "https://x.com/MollieeWalkerr/status/2126437742884368615?a=hM8axj4W0PbkYlKP80Q&s=20",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:40:57.897Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020411",
           "groups": {
             "f1": [
               {
@@ -2426,14 +2427,14 @@
             ],
             "g": [
               {
-                "name": "Dylan Garand",
+                "name": "Joonas Korpisalo",
                 "position": "g1",
-                "player_id": 32794
+                "player_id": 2556
               },
               {
-                "name": "Joonas Korpisalo",
+                "name": "Dylan Garand",
                 "position": "g2",
-                "player_id": 2556
+                "player_id": 32794
               }
             ],
             "pp1": [
@@ -2470,9 +2471,9 @@
                 "player_id": 2787
               },
               {
-                "name": "Max Sasson",
+                "name": "Taylor Raddysh",
                 "position": "sk2",
-                "player_id": 30007
+                "player_id": 3922
               },
               {
                 "name": "Will Cuylle",
@@ -2589,7 +2590,7 @@
         "goalie": {
           "name": "Sergei Bobrovsky",
           "status": "CONFIRMED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": "2026-11-25T19:57:28.063Z",
           "source_name": "Mark Masters",
           "source_url": "https://x.com/markhmasters/status/2125679266381611327?a=4K-W8bZoTBqK5zX5CEA&s=20",
@@ -2597,10 +2598,10 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T17:41:11.536Z",
-          "source_name": "David Alter",
-          "source_url": "https://x.com/davidalter/status/2126370182159585655",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T15:48:08.405Z",
+          "source_name": "Projected",
+          "source_url": "https://www.dailyfaceoff.com/teams/toronto-maple-leafs/line-combinations",
           "groups": {
             "f1": [
               {
@@ -2684,18 +2685,6 @@
             ],
             "d2": [
               {
-                "name": "Oliver Ekman-Larsson",
-                "position": "ld",
-                "player_id": 1172
-              },
-              {
-                "name": "Chris Tanev",
-                "position": "rd",
-                "player_id": 1494
-              }
-            ],
-            "d3": [
-              {
                 "name": "Morgan Rielly",
                 "position": "ld",
                 "player_id": 1935
@@ -2706,16 +2695,28 @@
                 "player_id": 2702
               }
             ],
-            "g": [
+            "d3": [
               {
-                "name": "Anthony Stolarz",
-                "position": "g1",
-                "player_id": 2432
+                "name": "Oliver Ekman-Larsson",
+                "position": "ld",
+                "player_id": 1172
               },
               {
+                "name": "Dakota Mermis",
+                "position": "rd",
+                "player_id": 2914
+              }
+            ],
+            "g": [
+              {
                 "name": "Sergei Bobrovsky",
-                "position": "g2",
+                "position": "g1",
                 "player_id": 1117
+              },
+              {
+                "name": "Anthony Stolarz",
+                "position": "g2",
+                "player_id": 2432
               }
             ],
             "pp1": [
@@ -2779,31 +2780,31 @@
                 "player_id": 3798
               },
               {
-                "name": "Brandon Duhaime",
+                "name": "Colton Sissons",
                 "position": "sk2",
-                "player_id": 26984
+                "player_id": 2030
               },
               {
-                "name": "Jake McCabe",
+                "name": "Oliver Ekman-Larsson",
                 "position": "sk3",
-                "player_id": 2349
+                "player_id": 1172
               },
               {
-                "name": "Chris Tanev",
+                "name": "Troy Stecher",
                 "position": "sk4",
-                "player_id": 1494
+                "player_id": 2702
               }
             ],
             "pk2": [
               {
-                "name": "Colton Sissons",
+                "name": "Nick Paul",
                 "position": "sk1",
-                "player_id": 2030
+                "player_id": 2357
               },
               {
-                "name": "Nick Paul",
+                "name": "Brandon Duhaime",
                 "position": "sk2",
-                "player_id": 2357
+                "player_id": 26984
               },
               {
                 "name": "Morgan Rielly",
@@ -2811,9 +2812,9 @@
                 "player_id": 1935
               },
               {
-                "name": "Troy Stecher",
+                "name": "Jake McCabe",
                 "position": "sk4",
-                "player_id": 2702
+                "player_id": 2349
               }
             ]
           },
@@ -2831,10 +2832,10 @@
               "player_id": 2131
             },
             {
-              "name": "Nick Blankenburg",
+              "name": "Chris Tanev",
               "injury_status": "ir",
               "game_time_decision": false,
-              "player_id": 36299
+              "player_id": 1494
             },
             {
               "name": "Miles Wood",
@@ -2866,26 +2867,26 @@
       "home": {
         "abbr": "PIT",
         "goalie": {
-          "name": "Sergei Murashov",
+          "name": "Arturs Silovs",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 36361
+          "player_id": 31270
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-28T00:45:39.782Z",
-          "source_name": "Pittsburgh Penguins",
-          "source_url": "https://x.com/penguins/status/2126477290137612637?a=2WpdIVm89VAR2nYeBTY&s=20",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:47:06.541Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020413",
           "groups": {
             "f1": [
               {
-                "name": "Evgeni Malkin",
+                "name": "Tommy Novak",
                 "position": "lw",
-                "player_id": 1236
+                "player_id": 26595
               },
               {
                 "name": "Sidney Crosby",
@@ -2900,9 +2901,9 @@
             ],
             "f2": [
               {
-                "name": "Tommy Novak",
+                "name": "Evgeni Malkin",
                 "position": "lw",
-                "player_id": 26595
+                "player_id": 1236
               },
               {
                 "name": "Ben Kindel",
@@ -2987,14 +2988,14 @@
             ],
             "g": [
               {
-                "name": "Sergei Murashov",
+                "name": "Arturs Silovs",
                 "position": "g1",
-                "player_id": 36361
+                "player_id": 31270
               },
               {
-                "name": "Arturs Silovs",
+                "name": "Sergei Murashov",
                 "position": "g2",
-                "player_id": 31270
+                "player_id": 36361
               }
             ],
             "pp1": [
@@ -3130,20 +3131,20 @@
       "away": {
         "abbr": "OTT",
         "goalie": {
-          "name": "Linus Ullmark",
+          "name": "Samuel Ersson",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 2534
+          "player_id": 29149
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T19:46:04.847Z",
-          "source_name": "Ottawa Senators",
-          "source_url": "https://x.com/Senators/status/2126400522718413212/photo/1",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:25:58.248Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020404",
           "groups": {
             "f1": [
               {
@@ -3251,14 +3252,14 @@
             ],
             "g": [
               {
-                "name": "Linus Ullmark",
+                "name": "Samuel Ersson",
                 "position": "g1",
-                "player_id": 2534
+                "player_id": 29149
               },
               {
-                "name": "Samuel Ersson",
+                "name": "Linus Ullmark",
                 "position": "g2",
-                "player_id": 29149
+                "player_id": 2534
               }
             ],
             "pp1": [
@@ -3290,9 +3291,9 @@
             ],
             "pp2": [
               {
-                "name": "Ridly Greig",
+                "name": "Andre Burakovsky",
                 "position": "sk1",
-                "player_id": 30383
+                "player_id": 2154
               },
               {
                 "name": "Dylan Cozens",
@@ -3310,9 +3311,9 @@
                 "player_id": 2492
               },
               {
-                "name": "Andre Burakovsky",
+                "name": "Jordan Spence",
                 "position": "sk5",
-                "player_id": 2154
+                "player_id": 29922
               }
             ],
             "pk1": [
@@ -3380,16 +3381,16 @@
         "abbr": "CAR",
         "goalie": {
           "name": "Pyotr Kochetkov",
-          "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "source_timestamp": null,
-          "source_name": null,
-          "source_url": null,
+          "status": "CONFIRMED",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "source_timestamp": "2026-11-28T16:10:53.301Z",
+          "source_name": "Cory Lavalette",
+          "source_url": "https://x.com/corylav/status/2126710055412343150?a=VdVKp5hkbQ1ZObyPAEo&s=20",
           "player_id": 30486
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "updated_at": "2026-11-27T16:39:30.280Z",
           "source_name": "Ryan Henkel",
           "source_url": "https://x.com/RyanHenkel_/status/2126344829504532605",
@@ -3631,20 +3632,20 @@
       "away": {
         "abbr": "WSH",
         "goalie": {
-          "name": "Logan Thompson",
+          "name": "Charlie Lindgren",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 28990
+          "player_id": 2615
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T19:36:59.794Z",
-          "source_name": "Sammi Silber",
-          "source_url": "https://x.com/sammisilber/status/2126399232445645050",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:21:39.150Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020406",
           "groups": {
             "f1": [
               {
@@ -3752,14 +3753,14 @@
             ],
             "g": [
               {
-                "name": "Logan Thompson",
+                "name": "Charlie Lindgren",
                 "position": "g1",
-                "player_id": 28990
+                "player_id": 2615
               },
               {
-                "name": "Charlie Lindgren",
+                "name": "Logan Thompson",
                 "position": "g2",
-                "player_id": 2615
+                "player_id": 28990
               }
             ],
             "pp1": [
@@ -3823,9 +3824,9 @@
                 "player_id": 1902
               },
               {
-                "name": "Alex Tuch",
+                "name": "Tom Wilson",
                 "position": "sk2",
-                "player_id": 2739
+                "player_id": 1930
               },
               {
                 "name": "Martin Fehervary",
@@ -3840,14 +3841,14 @@
             ],
             "pk2": [
               {
-                "name": "Justin Sourdif",
+                "name": "Aliaksei Protas",
                 "position": "sk1",
-                "player_id": 29606
+                "player_id": 30448
               },
               {
-                "name": "Aliaksei Protas",
+                "name": "Alex Tuch",
                 "position": "sk2",
-                "player_id": 30448
+                "player_id": 2739
               },
               {
                 "name": "Timothy Liljegren",
@@ -3880,20 +3881,20 @@
       "home": {
         "abbr": "STL",
         "goalie": {
-          "name": "Joel Hofer",
+          "name": "Jordan Binnington",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 28910
+          "player_id": 1984
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T18:39:29.082Z",
-          "source_name": "Matthew DeFranks",
-          "source_url": "https://x.com/MDeFranks/status/2126384489794322728",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:24:31.665Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020403",
           "groups": {
             "f1": [
               {
@@ -4001,14 +4002,14 @@
             ],
             "g": [
               {
-                "name": "Joel Hofer",
+                "name": "Jordan Binnington",
                 "position": "g1",
-                "player_id": 28910
+                "player_id": 1984
               },
               {
-                "name": "Jordan Binnington",
+                "name": "Joel Hofer",
                 "position": "g2",
-                "player_id": 1984
+                "player_id": 28910
               }
             ],
             "pp1": [
@@ -4146,7 +4147,7 @@
         "goalie": {
           "name": "Ilya Sorokin",
           "status": "CONFIRMED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": "2026-11-27T16:38:09.017Z",
           "source_name": "Andrew Gross",
           "source_url": "https://x.com/AGrossNewsday/status/2126354290734424558",
@@ -4154,10 +4155,10 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-28T00:08:04.913Z",
-          "source_name": "Stefen Rosner",
-          "source_url": "https://x.com/stefen_rosner/status/2126467906833912188?a=KHXzZ9gy2ZWExMjgc0Y&s=20",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:46:13.055Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020412",
           "groups": {
             "f1": [
               {
@@ -4205,9 +4206,9 @@
                 "player_id": 2057
               },
               {
-                "name": "Calum Ritchie",
+                "name": "Matias Maccelli",
                 "position": "rw",
-                "player_id": 35084
+                "player_id": 30063
               }
             ],
             "f4": [
@@ -4222,9 +4223,9 @@
                 "player_id": 1807
               },
               {
-                "name": "Matias Maccelli",
+                "name": "Calum Ritchie",
                 "position": "rw",
-                "player_id": 30063
+                "player_id": 35084
               }
             ],
             "d1": [
@@ -4265,14 +4266,14 @@
             ],
             "g": [
               {
-                "name": "Semyon Varlamov",
+                "name": "Ilya Sorokin",
                 "position": "g1",
-                "player_id": 1545
+                "player_id": 25264
               },
               {
-                "name": "Ilya Sorokin",
+                "name": "Semyon Varlamov",
                 "position": "g2",
-                "player_id": 25264
+                "player_id": 1545
               }
             ],
             "pp1": [
@@ -4399,20 +4400,20 @@
       "home": {
         "abbr": "PHI",
         "goalie": {
-          "name": "Dan Vladar",
-          "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "source_timestamp": null,
-          "source_name": null,
-          "source_url": null,
-          "player_id": 3831
+          "name": "Joseph Woll",
+          "status": "CONFIRMED",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "source_timestamp": "2026-11-28T15:48:23.702Z",
+          "source_name": "Bill Meltzer",
+          "source_url": "https://www.nhl.com/news/rav4-things-flyers-vs-islanders-x6597",
+          "player_id": 27288
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T19:44:15.257Z",
-          "source_name": "Jackie Spiegel",
-          "source_url": "https://x.com/jackiespiegel93/status/2126400156803502495",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:31:20.751Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020405",
           "groups": {
             "f1": [
               {
@@ -4441,6 +4442,11 @@
                 "name": "Denver Barkey",
                 "position": "c",
                 "player_id": 35098
+              },
+              {
+                "name": "Cole Knuble",
+                "position": "rw",
+                "player_id": 33787
               }
             ],
             "f3": [
@@ -4461,11 +4467,6 @@
               }
             ],
             "f4": [
-              {
-                "name": "Cole Knuble",
-                "position": "lw",
-                "player_id": 33787
-              },
               {
                 "name": "Sean Couturier",
                 "position": "c",
@@ -4515,14 +4516,14 @@
             ],
             "g": [
               {
-                "name": "Dan Vladar",
+                "name": "Joseph Woll",
                 "position": "g1",
-                "player_id": 3831
+                "player_id": 27288
               },
               {
-                "name": "Joseph Woll",
+                "name": "Dan Vladar",
                 "position": "g2",
-                "player_id": 27288
+                "player_id": 3831
               }
             ],
             "pp1": [
@@ -4537,9 +4538,9 @@
                 "player_id": 35098
               },
               {
-                "name": "Tyson Foerster",
+                "name": "Michael Bunting",
                 "position": "sk3",
-                "player_id": 29750
+                "player_id": 3778
               },
               {
                 "name": "Trevor Zegras",
@@ -4569,14 +4570,14 @@
                 "player_id": 33787
               },
               {
-                "name": "Cam York",
+                "name": "Tyson Foerster",
                 "position": "sk4",
-                "player_id": 30422
+                "player_id": 29750
               },
               {
-                "name": "Travis Sanheim",
+                "name": "David Jiricek",
                 "position": "sk5",
-                "player_id": 2827
+                "player_id": 34374
               }
             ],
             "pk1": [
@@ -4652,20 +4653,20 @@
       "away": {
         "abbr": "UTA",
         "goalie": {
-          "name": "Karel Vejmelka",
+          "name": "Sebastian Cossa",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "source_timestamp": null,
-          "source_name": null,
-          "source_url": null,
-          "player_id": 26614
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "source_timestamp": "2026-11-28T16:01:18.005Z",
+          "source_name": "Catherine Bogart",
+          "source_url": "https://www.nhl.com/news/utah-ends-central-division-road-trip-in-dallas-game-preview-11-28-26",
+          "player_id": 34654
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T17:53:39.136Z",
-          "source_name": "Utah Mammoth",
-          "source_url": "https://x.com/utahmammoth/status/2126371923777159346",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:20:23.867Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020402",
           "groups": {
             "f1": [
               {
@@ -4742,9 +4743,9 @@
                 "player_id": 2639
               },
               {
-                "name": "Andrew Peeke",
+                "name": "Gregor Biber",
                 "position": "rd",
-                "player_id": 27242
+                "player_id": 38911
               }
             ],
             "d2": [
@@ -4754,16 +4755,16 @@
                 "player_id": 38458
               },
               {
-                "name": "MacKenzie Weegar",
+                "name": "Andrew Peeke",
                 "position": "rd",
-                "player_id": 2777
+                "player_id": 27242
               }
             ],
             "d3": [
               {
-                "name": "Gregor Biber",
+                "name": "MacKenzie Weegar",
                 "position": "ld",
-                "player_id": 38911
+                "player_id": 2777
               },
               {
                 "name": "Zac Jones",
@@ -4773,14 +4774,14 @@
             ],
             "g": [
               {
-                "name": "Karel Vejmelka",
+                "name": "Sebastian Cossa",
                 "position": "g1",
-                "player_id": 26614
+                "player_id": 34654
               },
               {
-                "name": "Sebastian Cossa",
+                "name": "Karel Vejmelka",
                 "position": "g2",
-                "player_id": 34654
+                "player_id": 26614
               }
             ],
             "pp1": [
@@ -4827,9 +4828,9 @@
                 "player_id": 2796
               },
               {
-                "name": "MacKenzie Weegar",
+                "name": "Zac Jones",
                 "position": "sk4",
-                "player_id": 2777
+                "player_id": 30457
               },
               {
                 "name": "Daniil But",
@@ -4920,16 +4921,16 @@
         "abbr": "DAL",
         "goalie": {
           "name": "Jake Oettinger",
-          "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "source_timestamp": null,
-          "source_name": null,
-          "source_url": null,
+          "status": "CONFIRMED",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "source_timestamp": "2026-11-28T16:36:12.800Z",
+          "source_name": "Bruce LeVine",
+          "source_url": "https://x.com/BruceLeVinePuck/status/2126716353574736332?a=hPjAn3LLSctpt6I_Fbw&s=20",
           "player_id": 2813
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "updated_at": "2026-11-27T18:56:21.820Z",
           "source_name": "Projected",
           "source_url": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
@@ -4941,9 +4942,9 @@
                 "player_id": 2663
               },
               {
-                "name": "Roope Hintz",
+                "name": "Wyatt Johnston",
                 "position": "c",
-                "player_id": 2863
+                "player_id": 30835
               },
               {
                 "name": "Mikko Rantanen",
@@ -4958,9 +4959,9 @@
                 "player_id": 2793
               },
               {
-                "name": "Wyatt Johnston",
+                "name": "Roope Hintz",
                 "position": "c",
-                "player_id": 30835
+                "player_id": 2863
               },
               {
                 "name": "Arttu Hyry",
@@ -5177,20 +5178,20 @@
       "away": {
         "abbr": "SJS",
         "goalie": {
-          "name": "Yaroslav Askarov",
+          "name": "Alex Nedeljkovic",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 33018
+          "player_id": 2727
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T20:37:48.326Z",
-          "source_name": "Max Miller",
-          "source_url": "https://x.com/Real_Max_Miller/status/2126414728536740320",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:03:28.769Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020410",
           "groups": {
             "f1": [
               {
@@ -5298,14 +5299,14 @@
             ],
             "g": [
               {
-                "name": "Yaroslav Askarov",
+                "name": "Alex Nedeljkovic",
                 "position": "g1",
-                "player_id": 33018
+                "player_id": 2727
               },
               {
-                "name": "Alex Nedeljkovic",
+                "name": "Yaroslav Askarov",
                 "position": "g2",
-                "player_id": 2727
+                "player_id": 33018
               }
             ],
             "pp1": [
@@ -5320,9 +5321,9 @@
                 "player_id": 2145
               },
               {
-                "name": "Will Smith",
+                "name": "Tyler Toffoli",
                 "position": "sk3",
-                "player_id": 38126
+                "player_id": 1656
               },
               {
                 "name": "Macklin Celebrini",
@@ -5342,14 +5343,14 @@
                 "player_id": 2855
               },
               {
-                "name": "Adam Gaudette",
+                "name": "Michael Misa",
                 "position": "sk2",
-                "player_id": 4646
+                "player_id": 37508
               },
               {
-                "name": "Tyler Toffoli",
+                "name": "Adam Gaudette",
                 "position": "sk3",
-                "player_id": 1656
+                "player_id": 4646
               },
               {
                 "name": "Luca Cagnoni",
@@ -5357,16 +5358,16 @@
                 "player_id": 38123
               },
               {
-                "name": "Michael Misa",
+                "name": "Will Smith",
                 "position": "sk5",
-                "player_id": 37508
+                "player_id": 38126
               }
             ],
             "pk1": [
               {
-                "name": "Zack Ostapchuk",
+                "name": "Ty Dellandrea",
                 "position": "sk1",
-                "player_id": 34545
+                "player_id": 4813
               },
               {
                 "name": "Barclay Goodrow",
@@ -5379,9 +5380,9 @@
                 "player_id": 2139
               },
               {
-                "name": "Michael Kesselring",
+                "name": "Nolan Allan",
                 "position": "sk4",
-                "player_id": 29644
+                "player_id": 32541
               }
             ],
             "pk2": [
@@ -5391,14 +5392,14 @@
                 "player_id": 2145
               },
               {
-                "name": "Ty Dellandrea",
+                "name": "Adam Gaudette",
                 "position": "sk2",
-                "player_id": 4813
+                "player_id": 4646
               },
               {
-                "name": "Nolan Allan",
+                "name": "Michael Kesselring",
                 "position": "sk3",
-                "player_id": 32541
+                "player_id": 29644
               },
               {
                 "name": "Sam Dickinson",
@@ -5438,20 +5439,20 @@
       "home": {
         "abbr": "COL",
         "goalie": {
-          "name": "Mackenzie Blackwood",
+          "name": "Scott Wedgewood",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 3792
+          "player_id": 1873
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T21:01:33.555Z",
-          "source_name": "Projected",
-          "source_url": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:37:56.172Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020408",
           "groups": {
             "f1": [
               {
@@ -5499,16 +5500,16 @@
                 "player_id": 34353
               },
               {
-                "name": "Taylor Makar",
+                "name": "Adam Beckman",
                 "position": "rw",
-                "player_id": 38433
+                "player_id": 30436
               }
             ],
             "f4": [
               {
-                "name": "Adam Beckman",
+                "name": "Taylor Makar",
                 "position": "lw",
-                "player_id": 30436
+                "player_id": 38433
               },
               {
                 "name": "Parker Kelly",
@@ -5559,14 +5560,14 @@
             ],
             "g": [
               {
-                "name": "Mackenzie Blackwood",
+                "name": "Scott Wedgewood",
                 "position": "g1",
-                "player_id": 3792
+                "player_id": 1873
               },
               {
-                "name": "Scott Wedgewood",
+                "name": "Mackenzie Blackwood",
                 "position": "g2",
-                "player_id": 1873
+                "player_id": 3792
               }
             ],
             "pp1": [
@@ -5586,9 +5587,9 @@
                 "player_id": 3818
               },
               {
-                "name": "Sam Malinski",
+                "name": "Adam Beckman",
                 "position": "sk4",
-                "player_id": 37993
+                "player_id": 30436
               },
               {
                 "name": "Cale Makar",
@@ -5710,7 +5711,7 @@
         "goalie": {
           "name": "Lukas Dostal",
           "status": "CONFIRMED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": "2026-11-28T00:20:02.886Z",
           "source_name": "Zach Cavanagh",
           "source_url": "https://x.com/ZachCav/status/2126469812734017855?a=obnBGs1YC6i7ApvUlxs&s=20",
@@ -5718,10 +5719,10 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T20:39:05.111Z",
-          "source_name": "Zach Cavanagh",
-          "source_url": "https://x.com/ZachCav/status/2126414886054100998",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:40:14.148Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020409",
           "groups": {
             "f1": [
               {
@@ -5784,11 +5785,6 @@
                 "name": "Nikita Nesterenko",
                 "position": "c",
                 "player_id": 30726
-              },
-              {
-                "name": "Nico Myatovic",
-                "position": "rw",
-                "player_id": 31622
               }
             ],
             "d1": [
@@ -5878,9 +5874,9 @@
                 "player_id": 37324
               },
               {
-                "name": "Nico Myatovic",
+                "name": "Frank Vatrano",
                 "position": "sk3",
-                "player_id": 31622
+                "player_id": 2545
               },
               {
                 "name": "Troy Terry",
@@ -5963,20 +5959,20 @@
       "home": {
         "abbr": "LAK",
         "goalie": {
-          "name": "Darcy Kuemper",
+          "name": "Anton Forsberg",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 1692
+          "player_id": 2394
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T20:39:51.637Z",
-          "source_name": "Jared Shafran",
-          "source_url": "https://x.com/jaredshafran/status/2126415014244540495",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:39:07.722Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020409",
           "groups": {
             "f1": [
               {
@@ -6084,14 +6080,14 @@
             ],
             "g": [
               {
-                "name": "Darcy Kuemper",
+                "name": "Anton Forsberg",
                 "position": "g1",
-                "player_id": 1692
+                "player_id": 2394
               },
               {
-                "name": "Anton Forsberg",
+                "name": "Darcy Kuemper",
                 "position": "g2",
-                "player_id": 2394
+                "player_id": 1692
               }
             ],
             "pp1": [
@@ -6209,20 +6205,20 @@
       "away": {
         "abbr": "EDM",
         "goalie": {
-          "name": "Tristan Jarry",
+          "name": "Devon Levi",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 2626
+          "player_id": 33010
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-27T16:51:24.813Z",
-          "source_name": "Bob Stauffer",
-          "source_url": "https://pro.x.com/EdmontonOilers/status/2126357313502273906/photo/1",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T16:49:50.583Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020414",
           "groups": {
             "f1": [
               {
@@ -6330,14 +6326,14 @@
             ],
             "g": [
               {
-                "name": "Tristan Jarry",
+                "name": "Devon Levi",
                 "position": "g1",
-                "player_id": 2626
+                "player_id": 33010
               },
               {
-                "name": "Devon Levi",
+                "name": "Tristan Jarry",
                 "position": "g2",
-                "player_id": 33010
+                "player_id": 2626
               }
             ],
             "pp1": [
@@ -6384,9 +6380,9 @@
                 "player_id": 2662
               },
               {
-                "name": "Mattias Ekholm",
+                "name": "Jake Walman",
                 "position": "sk4",
-                "player_id": 1675
+                "player_id": 2859
               },
               {
                 "name": "Ryan Shea",
@@ -6484,7 +6480,7 @@
         "goalie": {
           "name": "Joey Daccord",
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -6492,10 +6488,10 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-28T07:04:59.627811-05:00",
-          "updated_at": "2026-11-28T03:13:39.733Z",
-          "source_name": "Seattle Kraken",
-          "source_url": "https://x.com/SeattleKraken/status/2126479117302530103?a=HaEZ-G1Qx719LzypWOE&s=20",
+          "observed_at": "2026-11-28T12:21:25.208201-05:00",
+          "updated_at": "2026-11-28T17:04:02.286Z",
+          "source_name": "Last Game (2026-11-27)",
+          "source_url": "https://www.nhl.com/gamecenter/2026020414",
           "groups": {
             "f1": [
               {
@@ -6608,9 +6604,9 @@
                 "player_id": 23589
               },
               {
-                "name": "Philipp Grubauer",
+                "name": "Nikke Kokko",
                 "position": "g2",
-                "player_id": 2065
+                "player_id": 36358
               }
             ],
             "pp1": [
@@ -6714,12 +6710,6 @@
           },
           "injuries": [
             {
-              "name": "Philipp Grubauer",
-              "injury_status": null,
-              "game_time_decision": true,
-              "player_id": 2065
-            },
-            {
               "name": "Jared McCann",
               "injury_status": "ir",
               "game_time_decision": false,
@@ -6730,6 +6720,12 @@
               "injury_status": "ir",
               "game_time_decision": false,
               "player_id": 27811
+            },
+            {
+              "name": "Philipp Grubauer",
+              "injury_status": "ir",
+              "game_time_decision": false,
+              "player_id": 2065
             }
           ]
         }
