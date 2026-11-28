@@ -1,0 +1,1186 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T20:20:23.100757Z",
+  "source": "The Odds API",
+  "source_url": "https://the-odds-api.com/",
+  "source_tier": "MULTIBOOK_WHEN_AT_LEAST_2_BOOKS",
+  "benchmark_only": true,
+  "method": "Median of per-sportsbook two-way, de-vigged away win probabilities; displayed market moneyline is median across book prices.",
+  "games": [
+    {
+      "game_id": 2026020415,
+      "away_abbr": "MTL",
+      "home_abbr": "VGK",
+      "start_time_et": "2026-11-28T16:00:00-05:00",
+      "market_ml_away": -108,
+      "market_ml_home": -110,
+      "no_vig_away": 0.5,
+      "no_vig_home": 0.5,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": -110,
+          "home_ml": -110,
+          "away_no_vig": 0.5,
+          "home_no_vig": 0.5,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": -108,
+          "home_ml": -106,
+          "away_no_vig": 0.5022575,
+          "home_no_vig": 0.4977425,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": -105,
+          "home_ml": -114,
+          "away_no_vig": 0.4901832,
+          "home_no_vig": 0.5098168,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": -110,
+          "home_ml": -110,
+          "away_no_vig": 0.5,
+          "home_no_vig": 0.5,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": -105,
+          "home_ml": -115,
+          "away_no_vig": 0.4891658,
+          "home_no_vig": 0.5108342,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": -108,
+          "home_ml": -112,
+          "away_no_vig": 0.4956702,
+          "home_no_vig": 0.5043298,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": -110,
+          "home_ml": -110,
+          "away_no_vig": 0.5,
+          "home_no_vig": 0.5,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": -108,
+          "home_ml": -106,
+          "away_no_vig": 0.5022575,
+          "home_no_vig": 0.4977425,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": -106,
+          "home_ml": -115,
+          "away_no_vig": 0.4903184,
+          "home_no_vig": 0.5096816,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    },
+    {
+      "game_id": 2026020416,
+      "away_abbr": "TBL",
+      "home_abbr": "FLA",
+      "start_time_et": "2026-11-28T18:00:00-05:00",
+      "market_ml_away": -114,
+      "market_ml_home": -105,
+      "no_vig_away": 0.5108342,
+      "no_vig_home": 0.4891658,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": -115,
+          "home_ml": -105,
+          "away_no_vig": 0.5108342,
+          "home_no_vig": 0.4891658,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": -114,
+          "home_ml": 100,
+          "away_no_vig": 0.5158371,
+          "home_no_vig": 0.4841629,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": -106,
+          "home_ml": -112,
+          "away_no_vig": 0.493413,
+          "home_no_vig": 0.506587,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": -115,
+          "home_ml": -105,
+          "away_no_vig": 0.5108342,
+          "home_no_vig": 0.4891658,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": -112,
+          "home_ml": -108,
+          "away_no_vig": 0.5043298,
+          "home_no_vig": 0.4956702,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": -115,
+          "home_ml": -105,
+          "away_no_vig": 0.5108342,
+          "home_no_vig": 0.4891658,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": -110,
+          "home_ml": -110,
+          "away_no_vig": 0.5,
+          "home_no_vig": 0.5,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": -114,
+          "home_ml": 100,
+          "away_no_vig": 0.5158371,
+          "home_no_vig": 0.4841629,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": -112,
+          "home_ml": -109,
+          "away_no_vig": 0.5032247,
+          "home_no_vig": 0.4967753,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    },
+    {
+      "game_id": 2026020417,
+      "away_abbr": "NSH",
+      "home_abbr": "DET",
+      "start_time_et": "2026-11-28T19:00:00-05:00",
+      "market_ml_away": -106,
+      "market_ml_home": -112,
+      "no_vig_away": 0.4923674,
+      "no_vig_home": 0.5076326,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": -105,
+          "home_ml": -115,
+          "away_no_vig": 0.4891658,
+          "home_no_vig": 0.5108342,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": -102,
+          "home_ml": -112,
+          "away_no_vig": 0.4887001,
+          "home_no_vig": 0.5112999,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": -106,
+          "home_ml": -113,
+          "away_no_vig": 0.4923674,
+          "home_no_vig": 0.5076326,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": -110,
+          "home_ml": -110,
+          "away_no_vig": 0.5,
+          "home_no_vig": 0.5,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": -105,
+          "home_ml": -115,
+          "away_no_vig": 0.4891658,
+          "home_no_vig": 0.5108342,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": -108,
+          "home_ml": -112,
+          "away_no_vig": 0.4956702,
+          "home_no_vig": 0.5043298,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": -110,
+          "home_ml": -110,
+          "away_no_vig": 0.5,
+          "home_no_vig": 0.5,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": -102,
+          "home_ml": -112,
+          "away_no_vig": 0.4887001,
+          "home_no_vig": 0.5112999,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": -109,
+          "home_ml": -113,
+          "away_no_vig": 0.4957296,
+          "home_no_vig": 0.5042704,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    },
+    {
+      "game_id": 2026020418,
+      "away_abbr": "WPG",
+      "home_abbr": "NJD",
+      "start_time_et": "2026-11-28T19:00:00-05:00",
+      "market_ml_away": 156,
+      "market_ml_home": -185,
+      "no_vig_away": 0.3780718,
+      "no_vig_home": 0.6219282,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": 145,
+          "home_ml": -180,
+          "away_no_vig": 0.3883495,
+          "home_no_vig": 0.6116505,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": 156,
+          "home_ml": -178,
+          "away_no_vig": 0.3789118,
+          "home_no_vig": 0.6210882,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": 165,
+          "home_ml": -200,
+          "away_no_vig": 0.3614458,
+          "home_no_vig": 0.6385542,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": 155,
+          "home_ml": -180,
+          "away_no_vig": 0.3788904,
+          "home_no_vig": 0.6211096,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": 160,
+          "home_ml": -185,
+          "away_no_vig": 0.3720627,
+          "home_no_vig": 0.6279373,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": 154,
+          "home_ml": -185,
+          "away_no_vig": 0.3775334,
+          "home_no_vig": 0.6224666,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": 158,
+          "home_ml": -192,
+          "away_no_vig": 0.3708596,
+          "home_no_vig": 0.6291404,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": 156,
+          "home_ml": -178,
+          "away_no_vig": 0.3789118,
+          "home_no_vig": 0.6210882,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": 152,
+          "home_ml": -188,
+          "away_no_vig": 0.3780718,
+          "home_no_vig": 0.6219282,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    },
+    {
+      "game_id": 2026020419,
+      "away_abbr": "CGY",
+      "home_abbr": "NYR",
+      "start_time_et": "2026-11-28T19:00:00-05:00",
+      "market_ml_away": 153,
+      "market_ml_home": -178,
+      "no_vig_away": 0.3831418,
+      "no_vig_home": 0.6168582,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": 150,
+          "home_ml": -185,
+          "away_no_vig": 0.3812709,
+          "home_no_vig": 0.6187291,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": 153,
+          "home_ml": -175,
+          "away_no_vig": 0.3831418,
+          "home_no_vig": 0.6168582,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": 155,
+          "home_ml": -182,
+          "away_no_vig": 0.3779654,
+          "home_no_vig": 0.6220346,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": 150,
+          "home_ml": -175,
+          "away_no_vig": 0.3859649,
+          "home_no_vig": 0.6140351,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": 158,
+          "home_ml": -183,
+          "away_no_vig": 0.3747649,
+          "home_no_vig": 0.6252351,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": 154,
+          "home_ml": -185,
+          "away_no_vig": 0.3775334,
+          "home_no_vig": 0.6224666,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": 146,
+          "home_ml": -178,
+          "away_no_vig": 0.3883332,
+          "home_no_vig": 0.6116668,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": 153,
+          "home_ml": -175,
+          "away_no_vig": 0.3831418,
+          "home_no_vig": 0.6168582,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": 144,
+          "home_ml": -178,
+          "away_no_vig": 0.390274,
+          "home_no_vig": 0.609726,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    },
+    {
+      "game_id": 2026020420,
+      "away_abbr": "TOR",
+      "home_abbr": "PIT",
+      "start_time_et": "2026-11-28T19:00:00-05:00",
+      "market_ml_away": 110,
+      "market_ml_home": -125,
+      "no_vig_away": 0.4615385,
+      "no_vig_home": 0.5384615,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": 110,
+          "home_ml": -130,
+          "away_no_vig": 0.4572565,
+          "home_no_vig": 0.5427435,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": 110,
+          "home_ml": -125,
+          "away_no_vig": 0.4615385,
+          "home_no_vig": 0.5384615,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": 106,
+          "home_ml": -125,
+          "away_no_vig": 0.4663212,
+          "home_no_vig": 0.5336788,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": 105,
+          "home_ml": -125,
+          "away_no_vig": 0.4675325,
+          "home_no_vig": 0.5324675,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": 105,
+          "home_ml": -125,
+          "away_no_vig": 0.4675325,
+          "home_no_vig": 0.5324675,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": 114,
+          "home_ml": -135,
+          "away_no_vig": 0.4485589,
+          "home_no_vig": 0.5514411,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": 112,
+          "home_ml": -134,
+          "away_no_vig": 0.4516677,
+          "home_no_vig": 0.5483323,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": 110,
+          "home_ml": -125,
+          "away_no_vig": 0.4615385,
+          "home_no_vig": 0.5384615,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": 105,
+          "home_ml": -128,
+          "away_no_vig": 0.4649266,
+          "home_no_vig": 0.5350734,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    },
+    {
+      "game_id": 2026020421,
+      "away_abbr": "OTT",
+      "home_abbr": "CAR",
+      "start_time_et": "2026-11-28T19:00:00-05:00",
+      "market_ml_away": 215,
+      "market_ml_home": -255,
+      "no_vig_away": 0.3051953,
+      "no_vig_home": 0.6948047,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": 220,
+          "home_ml": -275,
+          "away_no_vig": 0.2988048,
+          "home_no_vig": 0.7011952,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": 218,
+          "home_ml": -252,
+          "away_no_vig": 0.3051953,
+          "home_no_vig": 0.6948047,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": 210,
+          "home_ml": -250,
+          "away_no_vig": 0.3111111,
+          "home_no_vig": 0.6888889,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": 210,
+          "home_ml": -250,
+          "away_no_vig": 0.3111111,
+          "home_no_vig": 0.6888889,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": 215,
+          "home_ml": -260,
+          "away_no_vig": 0.3053435,
+          "home_no_vig": 0.6946565,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": 215,
+          "home_ml": -265,
+          "away_no_vig": 0.30423,
+          "home_no_vig": 0.69577,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": 215,
+          "home_ml": -265,
+          "away_no_vig": 0.30423,
+          "home_no_vig": 0.69577,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": 218,
+          "home_ml": -252,
+          "away_no_vig": 0.3051953,
+          "home_no_vig": 0.6948047,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": 202,
+          "home_ml": -255,
+          "away_no_vig": 0.3155275,
+          "home_no_vig": 0.6844725,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    },
+    {
+      "game_id": 2026020422,
+      "away_abbr": "WSH",
+      "home_abbr": "STL",
+      "start_time_et": "2026-11-28T19:00:00-05:00",
+      "market_ml_away": -118,
+      "market_ml_home": -101,
+      "no_vig_away": 0.5180993,
+      "no_vig_home": 0.4819007,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": -118,
+          "home_ml": -102,
+          "away_no_vig": 0.5173641,
+          "home_no_vig": 0.4826359,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": -115,
+          "home_ml": 101,
+          "away_no_vig": 0.5180993,
+          "home_no_vig": 0.4819007,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": -121,
+          "home_ml": 102,
+          "away_no_vig": 0.5251601,
+          "home_no_vig": 0.4748399,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": -115,
+          "home_ml": -105,
+          "away_no_vig": 0.5108342,
+          "home_no_vig": 0.4891658,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": -120,
+          "home_ml": 100,
+          "away_no_vig": 0.5217391,
+          "home_no_vig": 0.4782609,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": -118,
+          "home_ml": -102,
+          "away_no_vig": 0.5173641,
+          "home_no_vig": 0.4826359,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": -115,
+          "home_ml": -104,
+          "away_no_vig": 0.5120035,
+          "home_no_vig": 0.4879965,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": -115,
+          "home_ml": 101,
+          "away_no_vig": 0.5180993,
+          "home_no_vig": 0.4819007,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": -121,
+          "home_ml": -101,
+          "away_no_vig": 0.5214399,
+          "home_no_vig": 0.4785601,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    },
+    {
+      "game_id": 2026020423,
+      "away_abbr": "NYI",
+      "home_abbr": "PHI",
+      "start_time_et": "2026-11-28T19:30:00-05:00",
+      "market_ml_away": -118,
+      "market_ml_home": 100,
+      "no_vig_away": 0.5217391,
+      "no_vig_home": 0.4782609,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": -120,
+          "home_ml": 100,
+          "away_no_vig": 0.5217391,
+          "home_no_vig": 0.4782609,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": -117,
+          "home_ml": 103,
+          "away_no_vig": 0.5225628,
+          "home_no_vig": 0.4774372,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": -117,
+          "home_ml": -103,
+          "away_no_vig": 0.5151837,
+          "home_no_vig": 0.4848163,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": -115,
+          "home_ml": -105,
+          "away_no_vig": 0.5108342,
+          "home_no_vig": 0.4891658,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": -122,
+          "home_ml": 102,
+          "away_no_vig": 0.5260866,
+          "home_no_vig": 0.4739134,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": -118,
+          "home_ml": -102,
+          "away_no_vig": 0.5173641,
+          "home_no_vig": 0.4826359,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": -120,
+          "home_ml": 100,
+          "away_no_vig": 0.5217391,
+          "home_no_vig": 0.4782609,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": -117,
+          "home_ml": 103,
+          "away_no_vig": 0.5225628,
+          "home_no_vig": 0.4774372,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": -120,
+          "home_ml": -102,
+          "away_no_vig": 0.5192802,
+          "home_no_vig": 0.4807198,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    },
+    {
+      "game_id": 2026020424,
+      "away_abbr": "UTA",
+      "home_abbr": "DAL",
+      "start_time_et": "2026-11-28T20:00:00-05:00",
+      "market_ml_away": 130,
+      "market_ml_home": -151,
+      "no_vig_away": 0.4170074,
+      "no_vig_home": 0.5829926,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": 125,
+          "home_ml": -150,
+          "away_no_vig": 0.4255319,
+          "home_no_vig": 0.5744681,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": 133,
+          "home_ml": -151,
+          "away_no_vig": 0.4163695,
+          "home_no_vig": 0.5836305,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": 135,
+          "home_ml": -159,
+          "away_no_vig": 0.4093891,
+          "home_no_vig": 0.5906109,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": 129,
+          "home_ml": -150,
+          "away_no_vig": 0.42123,
+          "home_no_vig": 0.57877,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": 133,
+          "home_ml": -155,
+          "away_no_vig": 0.4138603,
+          "home_no_vig": 0.5861397,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": 130,
+          "home_ml": -155,
+          "away_no_vig": 0.4170074,
+          "home_no_vig": 0.5829926,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": 122,
+          "home_ml": -146,
+          "away_no_vig": 0.4314881,
+          "home_no_vig": 0.5685119,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": 133,
+          "home_ml": -151,
+          "away_no_vig": 0.4163695,
+          "home_no_vig": 0.5836305,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": 122,
+          "home_ml": -150,
+          "away_no_vig": 0.4288165,
+          "home_no_vig": 0.5711835,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    },
+    {
+      "game_id": 2026020425,
+      "away_abbr": "SJS",
+      "home_abbr": "COL",
+      "start_time_et": "2026-11-28T21:00:00-05:00",
+      "market_ml_away": 203,
+      "market_ml_home": -240,
+      "no_vig_away": 0.3185907,
+      "no_vig_home": 0.6814093,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": 195,
+          "home_ml": -235,
+          "away_no_vig": 0.3257963,
+          "home_no_vig": 0.6742037,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": 208,
+          "home_ml": -240,
+          "away_no_vig": 0.3150482,
+          "home_no_vig": 0.6849518,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": 205,
+          "home_ml": -250,
+          "away_no_vig": 0.3146067,
+          "home_no_vig": 0.6853933,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": 203,
+          "home_ml": -240,
+          "away_no_vig": 0.3185907,
+          "home_no_vig": 0.6814093,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": 195,
+          "home_ml": -235,
+          "away_no_vig": 0.3257963,
+          "home_no_vig": 0.6742037,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": 200,
+          "home_ml": -245,
+          "away_no_vig": 0.3194444,
+          "home_no_vig": 0.6805556,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": 205,
+          "home_ml": -255,
+          "away_no_vig": 0.3133966,
+          "home_no_vig": 0.6866034,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": 208,
+          "home_ml": -240,
+          "away_no_vig": 0.3150482,
+          "home_no_vig": 0.6849518,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": 188,
+          "home_ml": -236,
+          "away_no_vig": 0.3308129,
+          "home_no_vig": 0.6691871,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    },
+    {
+      "game_id": 2026020426,
+      "away_abbr": "ANA",
+      "home_abbr": "LAK",
+      "start_time_et": "2026-11-28T21:00:00-05:00",
+      "market_ml_away": 123,
+      "market_ml_home": -142,
+      "no_vig_away": 0.432469,
+      "no_vig_home": 0.567531,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": 125,
+          "home_ml": -150,
+          "away_no_vig": 0.4255319,
+          "home_no_vig": 0.5744681,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": 125,
+          "home_ml": -142,
+          "away_no_vig": 0.4309884,
+          "home_no_vig": 0.5690116,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": 123,
+          "home_ml": -143,
+          "away_no_vig": 0.432469,
+          "home_no_vig": 0.567531,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": 120,
+          "home_ml": -140,
+          "away_no_vig": 0.4379562,
+          "home_no_vig": 0.5620438,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": 122,
+          "home_ml": -142,
+          "away_no_vig": 0.4342833,
+          "home_no_vig": 0.5657167,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": 120,
+          "home_ml": -142,
+          "away_no_vig": 0.4365079,
+          "home_no_vig": 0.5634921,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": 125,
+          "home_ml": -150,
+          "away_no_vig": 0.4255319,
+          "home_no_vig": 0.5744681,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": 125,
+          "home_ml": -142,
+          "away_no_vig": 0.4309884,
+          "home_no_vig": 0.5690116,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": 118,
+          "home_ml": -145,
+          "away_no_vig": 0.4366423,
+          "home_no_vig": 0.5633577,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    },
+    {
+      "game_id": 2026020427,
+      "away_abbr": "EDM",
+      "home_abbr": "SEA",
+      "start_time_et": "2026-11-28T22:00:00-05:00",
+      "market_ml_away": -170,
+      "market_ml_home": 141,
+      "no_vig_away": 0.6017699,
+      "no_vig_home": 0.3982301,
+      "captured_at": "2026-11-28T20:20:23.100757Z",
+      "last_quote_at": "2026-11-28T20:19:57Z",
+      "book_count": 9,
+      "books": [
+        {
+          "bookmaker": "betmgm",
+          "away_ml": -170,
+          "home_ml": 140,
+          "away_no_vig": 0.6017699,
+          "home_no_vig": 0.3982301,
+          "quote_updated_at": "2026-11-28T20:18:33Z"
+        },
+        {
+          "bookmaker": "betonlineag",
+          "away_ml": -160,
+          "home_ml": 141,
+          "away_no_vig": 0.5972739,
+          "home_no_vig": 0.4027261,
+          "quote_updated_at": "2026-11-28T20:19:28Z"
+        },
+        {
+          "bookmaker": "betrivers",
+          "away_ml": -175,
+          "home_ml": 145,
+          "away_no_vig": 0.6092362,
+          "home_no_vig": 0.3907638,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "betus",
+          "away_ml": -160,
+          "home_ml": 138,
+          "away_no_vig": 0.5942572,
+          "home_no_vig": 0.4057428,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "bovada",
+          "away_ml": -172,
+          "home_ml": 147,
+          "away_no_vig": 0.6096665,
+          "home_no_vig": 0.3903335,
+          "quote_updated_at": "2026-11-28T20:19:34Z"
+        },
+        {
+          "bookmaker": "draftkings",
+          "away_ml": -170,
+          "home_ml": 142,
+          "away_no_vig": 0.603757,
+          "home_no_vig": 0.396243,
+          "quote_updated_at": "2026-11-28T20:19:27Z"
+        },
+        {
+          "bookmaker": "fanduel",
+          "away_ml": -170,
+          "home_ml": 140,
+          "away_no_vig": 0.6017699,
+          "home_no_vig": 0.3982301,
+          "quote_updated_at": "2026-11-28T20:19:55Z"
+        },
+        {
+          "bookmaker": "lowvig",
+          "away_ml": -160,
+          "home_ml": 141,
+          "away_no_vig": 0.5972739,
+          "home_no_vig": 0.4027261,
+          "quote_updated_at": "2026-11-28T20:19:57Z"
+        },
+        {
+          "bookmaker": "mybookieag",
+          "away_ml": -166,
+          "home_ml": 135,
+          "away_no_vig": 0.594574,
+          "home_no_vig": 0.405426,
+          "quote_updated_at": "2026-11-28T20:19:01Z"
+        }
+      ],
+      "status": "CURRENT",
+      "source": "The Odds API",
+      "source_url": "https://the-odds-api.com/"
+    }
+  ],
+  "last_poll_slot": "FIXED:2026-11-28T15:00:00-05:00",
+  "captured_poll_slots": [
+    "FIXED:2026-11-28T15:00:00-05:00"
+  ]
+}
