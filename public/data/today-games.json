@@ -2,7 +2,7 @@
   "date": "2026-11-28",
   "timezone": "America/New_York",
   "display_date": "Saturday, November 28",
-  "updated_at": "2026-11-28T12:21:13.555028-05:00",
+  "updated_at": "2026-11-28T17:21:21.560621-05:00",
   "source": "Official NHL live score feed",
   "games": [
     {
@@ -13,7 +13,7 @@
       "home_name": "Vegas Golden Knights",
       "time_et": "4:00 PM ET",
       "start_time_et": "2026-11-28T16:00:00-05:00",
-      "state": "FUT"
+      "state": "LIVE"
     },
     {
       "game_id": 2026020416,
