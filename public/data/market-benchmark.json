@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T17:28:42.961087Z",
+  "generated_at": "2026-11-29T21:09:59.126771Z",
   "source": "The Odds API",
   "source_url": "https://the-odds-api.com/",
   "source_tier": "MULTIBOOK_WHEN_AT_LEAST_2_BOOKS",
@@ -94,7 +94,7 @@
           "quote_updated_at": "2026-11-29T17:27:23Z"
         }
       ],
-      "status": "CURRENT",
+      "status": "LAST_PREGAME",
       "source": "The Odds API",
       "source_url": "https://the-odds-api.com/"
     },
@@ -103,12 +103,12 @@
       "away_abbr": "VAN",
       "home_abbr": "BOS",
       "start_time_et": "2026-11-29T17:00:00-05:00",
-      "market_ml_away": 250,
+      "market_ml_away": 245,
       "market_ml_home": -300,
-      "no_vig_away": 0.2758621,
-      "no_vig_home": 0.7241379,
-      "captured_at": "2026-11-29T17:28:42.961087Z",
-      "last_quote_at": "2026-11-29T17:28:35Z",
+      "no_vig_away": 0.2771206,
+      "no_vig_home": 0.7228794,
+      "captured_at": "2026-11-29T21:09:59.126771Z",
+      "last_quote_at": "2026-11-29T21:09:40Z",
       "book_count": 9,
       "books": [
         {
@@ -117,15 +117,15 @@
           "home_ml": -300,
           "away_no_vig": 0.2816901,
           "home_no_vig": 0.7183099,
-          "quote_updated_at": "2026-11-29T17:28:33Z"
+          "quote_updated_at": "2026-11-29T21:09:04Z"
         },
         {
           "bookmaker": "betonlineag",
-          "away_ml": 252,
-          "home_ml": -295,
-          "away_no_vig": 0.2755686,
-          "home_no_vig": 0.7244314,
-          "quote_updated_at": "2026-11-29T17:27:59Z"
+          "away_ml": 254,
+          "home_ml": -297,
+          "away_no_vig": 0.2740993,
+          "home_no_vig": 0.7259007,
+          "quote_updated_at": "2026-11-29T21:09:04Z"
         },
         {
           "bookmaker": "betrivers",
@@ -133,7 +133,7 @@
           "home_ml": -335,
           "away_no_vig": 0.2624039,
           "home_no_vig": 0.7375961,
-          "quote_updated_at": "2026-11-29T17:27:59Z"
+          "quote_updated_at": "2026-11-29T21:09:36Z"
         },
         {
           "bookmaker": "betus",
@@ -141,7 +141,7 @@
           "home_ml": -295,
           "away_no_vig": 0.2795965,
           "home_no_vig": 0.7204035,
-          "quote_updated_at": "2026-11-29T17:28:02Z"
+          "quote_updated_at": "2026-11-29T21:09:35Z"
         },
         {
           "bookmaker": "bovada",
@@ -149,7 +149,7 @@
           "home_ml": -300,
           "away_no_vig": 0.2758621,
           "home_no_vig": 0.7241379,
-          "quote_updated_at": "2026-11-29T17:28:35Z"
+          "quote_updated_at": "2026-11-29T21:09:40Z"
         },
         {
           "bookmaker": "draftkings",
@@ -157,31 +157,31 @@
           "home_ml": -298,
           "away_no_vig": 0.2820295,
           "home_no_vig": 0.7179705,
-          "quote_updated_at": "2026-11-29T17:27:59Z"
+          "quote_updated_at": "2026-11-29T21:09:01Z"
         },
         {
           "bookmaker": "fanduel",
-          "away_ml": 240,
-          "home_ml": -300,
-          "away_no_vig": 0.2816901,
-          "home_no_vig": 0.7183099,
-          "quote_updated_at": "2026-11-29T17:28:00Z"
+          "away_ml": 245,
+          "home_ml": -310,
+          "away_no_vig": 0.2771206,
+          "home_no_vig": 0.7228794,
+          "quote_updated_at": "2026-11-29T21:09:03Z"
         },
         {
           "bookmaker": "lowvig",
-          "away_ml": 252,
-          "home_ml": -295,
-          "away_no_vig": 0.2755686,
-          "home_no_vig": 0.7244314,
-          "quote_updated_at": "2026-11-29T17:28:01Z"
+          "away_ml": 254,
+          "home_ml": -297,
+          "away_no_vig": 0.2740993,
+          "home_no_vig": 0.7259007,
+          "quote_updated_at": "2026-11-29T21:09:36Z"
         },
         {
           "bookmaker": "mybookieag",
-          "away_ml": 260,
-          "home_ml": -340,
-          "away_no_vig": 0.2644231,
-          "home_no_vig": 0.7355769,
-          "quote_updated_at": "2026-11-29T17:27:23Z"
+          "away_ml": 236,
+          "home_ml": -300,
+          "away_no_vig": 0.2840909,
+          "home_no_vig": 0.7159091,
+          "quote_updated_at": "2026-11-29T21:09:35Z"
         }
       ],
       "status": "CURRENT",
@@ -189,8 +189,9 @@
       "source_url": "https://the-odds-api.com/"
     }
   ],
-  "last_poll_slot": "FIXED:2026-11-29T12:00:00-05:00",
+  "last_poll_slot": "FIXED:2026-11-29T15:00:00-05:00",
   "captured_poll_slots": [
-    "FIXED:2026-11-29T12:00:00-05:00"
+    "FIXED:2026-11-29T12:00:00-05:00",
+    "FIXED:2026-11-29T15:00:00-05:00"
   ]
 }
