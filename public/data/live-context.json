@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T07:04:05.407600-05:00",
+  "generated_at": "2026-11-29T12:24:57.855584-05:00",
   "provider": {
     "name": "Daily Faceoff public pages",
     "access_mode": "PUBLIC_PAGE_NEXT_DATA",
@@ -15,17 +15,17 @@
       "away": {
         "abbr": "MIN",
         "goalie": {
-          "name": "Jesper Wallstedt",
+          "name": "Filip Gustavsson",
           "status": "PROJECTED",
-          "observed_at": "2026-11-29T07:04:05.407600-05:00",
+          "observed_at": "2026-11-29T12:24:57.855584-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 31763
+          "player_id": 4565
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-29T07:04:05.407600-05:00",
+          "observed_at": "2026-11-29T12:24:57.855584-05:00",
           "updated_at": "2026-11-28T16:38:30.754Z",
           "source_name": "Last Game (2026-11-27)",
           "source_url": "https://www.nhl.com/gamecenter/2026020408",
@@ -136,14 +136,14 @@
             ],
             "g": [
               {
-                "name": "Jesper Wallstedt",
+                "name": "Filip Gustavsson",
                 "position": "g1",
-                "player_id": 31763
+                "player_id": 4565
               },
               {
-                "name": "Filip Gustavsson",
+                "name": "Jesper Wallstedt",
                 "position": "g2",
-                "player_id": 4565
+                "player_id": 31763
               }
             ],
             "pp1": [
@@ -266,7 +266,7 @@
         "goalie": {
           "name": "Spencer Knight",
           "status": "PROJECTED",
-          "observed_at": "2026-11-29T07:04:05.407600-05:00",
+          "observed_at": "2026-11-29T12:24:57.855584-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -274,7 +274,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-29T07:04:05.407600-05:00",
+          "observed_at": "2026-11-29T12:24:57.855584-05:00",
           "updated_at": "2026-11-28T16:44:09.970Z",
           "source_name": "Last Game (2026-11-27)",
           "source_url": "https://www.nhl.com/gamecenter/2026020411",
@@ -540,39 +540,22 @@
       "away": {
         "abbr": "VAN",
         "goalie": {
-          "name": "Kevin Lankinen",
+          "name": "Leevi Merilainen",
           "status": "PROJECTED",
-          "observed_at": "2026-11-29T07:04:05.407600-05:00",
+          "observed_at": "2026-11-29T12:24:57.855584-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
-          "player_id": 4757
+          "player_id": 34600
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-29T07:04:05.407600-05:00",
-          "updated_at": "2026-11-28T16:29:30.943Z",
-          "source_name": "Last Game (2026-11-27)",
-          "source_url": "https://www.nhl.com/gamecenter/2026020405",
+          "observed_at": "2026-11-29T12:24:57.855584-05:00",
+          "updated_at": "2026-11-29T13:45:26.956Z",
+          "source_name": "Projected",
+          "source_url": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
           "groups": {
             "f1": [
-              {
-                "name": "Jake DeBrusk",
-                "position": "lw",
-                "player_id": 2490
-              },
-              {
-                "name": "Filip Chytil",
-                "position": "c",
-                "player_id": 2811
-              },
-              {
-                "name": "Jonathan Lekkerimaki",
-                "position": "rw",
-                "player_id": 36365
-              }
-            ],
-            "f2": [
               {
                 "name": "Liam Ohgren",
                 "position": "lw",
@@ -587,6 +570,23 @@
                 "name": "Brock Boeser",
                 "position": "rw",
                 "player_id": 2497
+              }
+            ],
+            "f2": [
+              {
+                "name": "Jake DeBrusk",
+                "position": "lw",
+                "player_id": 2490
+              },
+              {
+                "name": "Jacob Quillan",
+                "position": "c",
+                "player_id": 32458
+              },
+              {
+                "name": "Jonathan Lekkerimaki",
+                "position": "rw",
+                "player_id": 36365
               }
             ],
             "f3": [
@@ -613,9 +613,9 @@
                 "player_id": 27620
               },
               {
-                "name": "Jacob Quillan",
+                "name": "Chase Wouters",
                 "position": "c",
-                "player_id": 32458
+                "player_id": 27658
               },
               {
                 "name": "Cole Reinhardt",
@@ -661,14 +661,14 @@
             ],
             "g": [
               {
-                "name": "Kevin Lankinen",
+                "name": "Leevi Merilainen",
                 "position": "g1",
-                "player_id": 4757
+                "player_id": 34600
               },
               {
-                "name": "Leevi Merilainen",
+                "name": "Kevin Lankinen",
                 "position": "g2",
-                "player_id": 34600
+                "player_id": 4757
               }
             ],
             "pp1": [
@@ -700,19 +700,19 @@
             ],
             "pp2": [
               {
-                "name": "Linus Karlsson",
+                "name": "Paul Cotter",
                 "position": "sk1",
+                "player_id": 27620
+              },
+              {
+                "name": "Linus Karlsson",
+                "position": "sk2",
                 "player_id": 29135
               },
               {
-                "name": "Filip Chytil",
-                "position": "sk2",
-                "player_id": 2811
-              },
-              {
-                "name": "Liam Ohgren",
+                "name": "Drew O'Connor",
                 "position": "sk3",
-                "player_id": 36367
+                "player_id": 32925
               },
               {
                 "name": "Zeev Buium",
@@ -720,21 +720,21 @@
                 "player_id": 33153
               },
               {
-                "name": "Drew O'Connor",
+                "name": "Liam Ohgren",
                 "position": "sk5",
-                "player_id": 32925
+                "player_id": 36367
               }
             ],
             "pk1": [
               {
-                "name": "Filip Chytil",
+                "name": "Ty Mueller",
                 "position": "sk1",
-                "player_id": 2811
+                "player_id": 31913
               },
               {
-                "name": "Brock Boeser",
+                "name": "Drew O'Connor",
                 "position": "sk2",
-                "player_id": 2497
+                "player_id": 32925
               },
               {
                 "name": "Elias Nils Pettersson",
@@ -754,9 +754,9 @@
                 "player_id": 29135
               },
               {
-                "name": "Paul Cotter",
+                "name": "Cole Reinhardt",
                 "position": "sk2",
-                "player_id": 27620
+                "player_id": 28385
               },
               {
                 "name": "Jamie Oleksiak",
@@ -772,12 +772,6 @@
           },
           "injuries": [
             {
-              "name": "Filip Chytil",
-              "injury_status": null,
-              "game_time_decision": true,
-              "player_id": 2811
-            },
-            {
               "name": "Thatcher Demko",
               "injury_status": "ir",
               "game_time_decision": false,
@@ -785,9 +779,15 @@
             },
             {
               "name": "Elias Pettersson",
-              "injury_status": "dtd",
+              "injury_status": "ir",
               "game_time_decision": false,
               "player_id": 2801
+            },
+            {
+              "name": "Filip Chytil",
+              "injury_status": "dtd",
+              "game_time_decision": false,
+              "player_id": 2811
             }
           ]
         }
@@ -797,7 +797,7 @@
         "goalie": {
           "name": "Michael DiPietro",
           "status": "CONFIRMED",
-          "observed_at": "2026-11-29T07:04:05.407600-05:00",
+          "observed_at": "2026-11-29T12:24:57.855584-05:00",
           "source_timestamp": "2026-11-28T16:52:48.782Z",
           "source_name": "Scott McLaughlin",
           "source_url": "https://x.com/smclaughlin9/status/2126720260241780750?a=WQhuDKIhMj6F-f6mR18&s=20",
@@ -805,10 +805,10 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-11-29T07:04:05.407600-05:00",
-          "updated_at": "2026-11-28T16:14:02.336Z",
-          "source_name": "Scott McLaughlin",
-          "source_url": "https://x.com/smclaughlin9/status/2126709167276847605?a=YRHUhRXJq0monrGwwdU&s=20",
+          "observed_at": "2026-11-29T12:24:57.855584-05:00",
+          "updated_at": "2026-11-29T13:38:19.205Z",
+          "source_name": "Jack Studley",
+          "source_url": "https://x.com/jackstudley13/status/2126710403715449303",
           "groups": {
             "f1": [
               {
@@ -916,36 +916,36 @@
             ],
             "g": [
               {
-                "name": "Jeremy Swayman",
+                "name": "Michael DiPietro",
                 "position": "g1",
-                "player_id": 28098
+                "player_id": 4771
               },
               {
-                "name": "Michael DiPietro",
+                "name": "Jeremy Swayman",
                 "position": "g2",
-                "player_id": 4771
+                "player_id": 28098
               }
             ],
             "pp1": [
               {
-                "name": "Morgan Geekie",
-                "position": "sk1",
-                "player_id": 28001
-              },
-              {
                 "name": "Elias Lindholm",
-                "position": "sk2",
+                "position": "sk1",
                 "player_id": 2133
               },
               {
                 "name": "Pavel Zacha",
-                "position": "sk3",
+                "position": "sk2",
                 "player_id": 2481
               },
               {
                 "name": "JJ Peterka",
-                "position": "sk4",
+                "position": "sk3",
                 "player_id": 31777
+              },
+              {
+                "name": "Morgan Geekie",
+                "position": "sk4",
+                "player_id": 28001
               },
               {
                 "name": "Charlie McAvoy",
@@ -955,24 +955,24 @@
             ],
             "pp2": [
               {
-                "name": "Matthew Poitras",
-                "position": "sk1",
-                "player_id": 33196
-              },
-              {
                 "name": "Fraser Minten",
-                "position": "sk2",
+                "position": "sk1",
                 "player_id": 31575
               },
               {
-                "name": "Casey Mittelstadt",
-                "position": "sk3",
-                "player_id": 2782
+                "name": "Matthew Poitras",
+                "position": "sk2",
+                "player_id": 33196
               },
               {
                 "name": "James Hagens",
-                "position": "sk4",
+                "position": "sk3",
                 "player_id": 37375
+              },
+              {
+                "name": "Casey Mittelstadt",
+                "position": "sk4",
+                "player_id": 2782
               },
               {
                 "name": "Mason Lohrei",
@@ -992,9 +992,9 @@
                 "player_id": 31738
               },
               {
-                "name": "Connor Clifton",
+                "name": "Nikita Zadorov",
                 "position": "sk3",
-                "player_id": 4833
+                "player_id": 2147
               },
               {
                 "name": "Will Borgen",
@@ -1004,24 +1004,24 @@
             ],
             "pk2": [
               {
-                "name": "Sean Kuraly",
+                "name": "Fraser Minten",
                 "position": "sk1",
-                "player_id": 2585
+                "player_id": 31575
               },
               {
-                "name": "Tanner Jeannot",
+                "name": "Mark Kastelic",
                 "position": "sk2",
-                "player_id": 4695
+                "player_id": 2904
+              },
+              {
+                "name": "Hampus Lindholm",
+                "position": "sk3",
+                "player_id": 1947
               },
               {
                 "name": "Charlie McAvoy",
-                "position": "sk3",
-                "player_id": 2645
-              },
-              {
-                "name": "Nikita Zadorov",
                 "position": "sk4",
-                "player_id": 2147
+                "player_id": 2645
               }
             ]
           },
