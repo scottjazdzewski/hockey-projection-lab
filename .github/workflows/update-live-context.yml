@@ -1,24 +1,8 @@
 name: Update Live NHL Context
 
+# Temporarily paused by owner request on 2026-12-01. Restore original triggers on resumption.
 on:
   workflow_dispatch:
-    inputs:
-      reason:
-        description: "Optional live-context refresh reason"
-        required: false
-        type: string
-  schedule:
-    # Five-minute heartbeat offset from the top of the hour. The gate below performs a provider pull only at
-    # fixed daily checkpoints or when a scheduled game is entering its
-    # ~30-minute or ~15-minute pregame window.
-    - cron: '2-57/5 * * * *'
-  push:
-    branches: [main]
-    paths:
-      - 'src/live_context/update_live_context.py'
-      - 'src/market/update_market_benchmark.py'
-      - '.github/workflows/update-live-context.yml'
-      - '.github/live-context-watchdog-trigger.txt'
 
 permissions:
   contents: write
@@ -30,6 +14,7 @@ concurrency:
 
 jobs:
   update:
+    if: ${{ false }} # Owner-requested production suspension
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

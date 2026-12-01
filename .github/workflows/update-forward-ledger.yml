@@ -1,17 +1,8 @@
 name: Update Forward Prediction Ledger
 
+# Temporarily paused by owner request on 2026-12-01. Restore original triggers on resumption.
 on:
   workflow_dispatch:
-  schedule:
-    # Offset from the live-context quarter-hour refreshes. This normally
-    # freezes the final forward snapshot about 10 minutes before :00/:30 starts,
-    # after the ~15-minute goalie/lineup refresh and any model rescore.
-    - cron: '7,22,37,52 * * * *'
-  push:
-    branches: [main]
-    paths:
-      - 'src/production/update_forward_ledger.py'
-      - '.github/workflows/update-forward-ledger.yml'
 
 permissions:
   contents: write
@@ -22,6 +13,7 @@ concurrency:
 
 jobs:
   update:
+    if: ${{ false }} # Owner-requested production suspension
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:

@@ -1,20 +1,8 @@
 name: Score Hockey Lab Game V1
 
+# Temporarily paused by owner request on 2026-12-01. Restore original triggers on resumption.
 on:
   workflow_dispatch:
-    inputs:
-      reason:
-        description: "Optional production rescore reason"
-        required: false
-        type: string
-  schedule:
-    - cron: '0 15 * * *'
-  push:
-    branches: [main]
-    paths:
-      - 'src/production/hockey_lab_game_v1.py'
-      - 'artifacts/models/goalie-adjustment-model.json'
-      - '.github/workflows/score-hockey-lab-game-v1.yml'
 
 permissions:
   contents: write
@@ -26,6 +14,7 @@ concurrency:
 
 jobs:
   score:
+    if: ${{ false }} # Owner-requested production suspension
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
