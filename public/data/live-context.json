@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T05:09:38.622026-05:00",
+  "generated_at": "2026-12-01T06:07:20.218417-05:00",
   "provider": {
     "name": "Daily Faceoff public pages",
     "access_mode": "PUBLIC_PAGE_NEXT_DATA",
@@ -17,7 +17,7 @@
         "goalie": {
           "name": "Dustin Wolf",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -25,7 +25,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-29T15:27:31.640Z",
           "source_name": "Last Game (2026-11-28)",
           "source_url": "https://www.nhl.com/gamecenter/2026020419",
@@ -272,7 +272,7 @@
         "goalie": {
           "name": "Daniil Tarasov",
           "status": "CONFIRMED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": "2026-11-30T17:29:27.066Z",
           "source_name": "Max Bultman",
           "source_url": "https://x.com/m_bultman/status/2127454378143494653?a=zbtbv6A75hV_7AeWeKE&s=20",
@@ -280,7 +280,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-30T18:03:54.075Z",
           "source_name": "Ansar Khan",
           "source_url": "https://x.com/ansarkhanmlive/status/2127433310511218711",
@@ -530,7 +530,7 @@
         "goalie": {
           "name": "Jacob Markstrom",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -538,7 +538,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-29T15:23:54.059Z",
           "source_name": "Last Game (2026-11-28)",
           "source_url": "https://www.nhl.com/gamecenter/2026020416",
@@ -779,7 +779,7 @@
         "goalie": {
           "name": "Ilya Sorokin",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -787,7 +787,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-30T18:09:54.875Z",
           "source_name": "Stefen Rosner",
           "source_url": "https://x.com/stefen_rosner/status/2127440013583340005",
@@ -1043,7 +1043,7 @@
         "goalie": {
           "name": "Leevi Merilainen",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -1051,7 +1051,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-30T15:19:58.150Z",
           "source_name": "Last Game (2026-11-29)",
           "source_url": "https://www.nhl.com/gamecenter/2026020429",
@@ -1304,7 +1304,7 @@
         "goalie": {
           "name": "Logan Thompson",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -1312,7 +1312,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-30T18:03:14.836Z",
           "source_name": "Sammi Silber",
           "source_url": "https://x.com/sammisilber/status/2127429333455417844",
@@ -1562,7 +1562,7 @@
         "goalie": {
           "name": "Yaroslav Askarov",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -1570,7 +1570,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-30T18:19:14.501Z",
           "source_name": "Sheng Peng",
           "source_url": "https://x.com/Sheng_Peng/status/2127454601171411353",
@@ -1829,7 +1829,7 @@
         "goalie": {
           "name": "Connor Hellebuyck",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -1837,7 +1837,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-30T18:13:29.812Z",
           "source_name": "Amanda Stein",
           "source_url": "https://x.com/amandacstein/status/2127441077074354659",
@@ -2087,7 +2087,7 @@
         "goalie": {
           "name": "Scott Wedgewood",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -2095,7 +2095,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-29T15:40:34.660Z",
           "source_name": "Last Game (2026-11-28)",
           "source_url": "https://www.nhl.com/gamecenter/2026020425",
@@ -2360,7 +2360,7 @@
         "goalie": {
           "name": "Jeremy Swayman",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -2368,7 +2368,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-30T18:07:29.045Z",
           "source_name": "Scott McLaughlin",
           "source_url": "https://x.com/smclaughlin9/status/2127436244057460972",
@@ -2612,7 +2612,7 @@
         "goalie": {
           "name": "Ukko-Pekka Luukkonen",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -2620,7 +2620,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-30T18:12:00.497Z",
           "source_name": "Paul Hamilton",
           "source_url": "https://x.com/pham1717/status/2127455289179877858",
@@ -2879,7 +2879,7 @@
         "goalie": {
           "name": "Devon Levi",
           "status": "CONFIRMED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": "2026-11-30T17:24:04.475Z",
           "source_name": "Jason Gregor",
           "source_url": "https://x.com/JasonGregor/status/2127452466656735279?a=1gSv-m3w7rkyLhw8RXc&s=20",
@@ -2887,7 +2887,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-30T18:13:02.328Z",
           "source_name": "Bob Stauffer",
           "source_url": "https://x.com/Bob_Stauffer/status/2127451316746346846",
@@ -3149,7 +3149,7 @@
         "goalie": {
           "name": "Jake Oettinger",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -3157,7 +3157,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-29T15:38:43.823Z",
           "source_name": "Last Game (2026-11-28)",
           "source_url": "https://www.nhl.com/gamecenter/2026020424",
@@ -3410,7 +3410,7 @@
         "goalie": {
           "name": "Joey Daccord",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -3418,7 +3418,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-12-01T02:28:33.226Z",
           "source_name": "@sound_hockey",
           "source_url": "https://x.com/sound_hockey/status/2127488400056009142?s=20",
@@ -3674,7 +3674,7 @@
         "goalie": {
           "name": "Jesper Wallstedt",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -3682,7 +3682,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-30T15:14:08.921Z",
           "source_name": "Last Game (2026-11-29)",
           "source_url": "https://www.nhl.com/gamecenter/2026020428",
@@ -3923,7 +3923,7 @@
         "goalie": {
           "name": "Lukas Dostal",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -3931,7 +3931,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-12-01T02:22:02.497Z",
           "source_name": "Derek Lee",
           "source_url": "https://x.com/Derek_Lee27/status/2127476972293103785",
@@ -4175,7 +4175,7 @@
         "goalie": {
           "name": "Adin Hill",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -4183,7 +4183,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-12-01T02:23:01.112Z",
           "source_name": "@SinBinVegas",
           "source_url": "https://x.com/SinBinVegas/status/2127478876079296753",
@@ -4424,7 +4424,7 @@
         "goalie": {
           "name": "Darcy Kuemper",
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "source_timestamp": null,
           "source_name": null,
           "source_url": null,
@@ -4432,7 +4432,7 @@
         },
         "lineup": {
           "status": "PROJECTED",
-          "observed_at": "2026-12-01T05:09:38.622026-05:00",
+          "observed_at": "2026-12-01T06:07:20.218417-05:00",
           "updated_at": "2026-11-29T15:42:31.903Z",
           "source_name": "Last Game (2026-11-28)",
           "source_url": "https://www.nhl.com/gamecenter/2026020426",
